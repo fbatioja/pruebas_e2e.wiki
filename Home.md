@@ -21,3 +21,15 @@ usuarios.
 ### 5. Diseño – sección navegación:
 La sección de diseño de navegación permite ordenar y referenciar las rutas asociadas a las
 páginas creadas.
+
+## Ventajas de utilizar Cypres:
+- x
+
+## Ventajas de utilizar Kraken:
+- x
+
+## Desventajas de utilizar Cypres:
+- x
+
+## Desventajas de utilizar Kraken:
+- x
