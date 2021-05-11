@@ -30,8 +30,8 @@ páginas creadas.
 - Lenguaje de programación: Hace uso de un lenguaje de programación con el que la mayoría de desarrolladores ha tenido algún tipo de acercamiento, que es javascript.
 - Ejecución de los escenarios: Se ejecutan de forma syncrona lo que permite tener un mayor control de los eventos
 - Faclidad de uso: Cuenta con una interfaz gráfica que aunque es muy sencilla, facilita el uso de la herramienta
-- Instalación: Es muy facil de intalar
-- Reportes: Es muy facil encontrar en donde se presenta una error y en la vista del navegador, se indica incluso la linea de nuestra prueba que presenta falla. 
+- Instalación: Es muy facil de instalar
+- Reportes: Es muy facil encontrar en donde se nos presenta una error ya que  la vista del navegador se indica la linea de nuestra prueba que presenta falla y va indicando en que parte del escenario de prueba se encuentra. Ademas se tiene un cronometro que permite ver rapidamente cuanto tiempo se tarda cada escenario
 
 ## Ventajas de utilizar Kraken:
 - Ejecución de los escenarios: Hay un mejor control de los estados 
