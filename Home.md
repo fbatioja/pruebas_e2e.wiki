@@ -45,6 +45,6 @@ páginas creadas.
 
 ## Desventajas de utilizar Kraken:
 - Economia: Requiere mejores recursos computacionales para usarla (espacio) y la configuración para empezar su uso requiere es más compleja que Cypress
-- Lenguaje de programación: Al hacer uso de librerías manejadas por Ruby se requiere tener conocimiento en el lenguaje y este no es tan ampliamente conocido, si se compara con Cypress
+- Lenguaje de programación: Al hacer uso de librerías manejadas por Ruby se requiere tener conocimiento en el lenguaje y este no es tan ampliamente conocido, si se compara con Cypress que usa javascript
 - Instalación: La herramienta al ofrecer soporte para realizar pruebas tanto en móviles para Android como en aplicaciones web, requiere que se instalen  JDK, SDK, Ruby + DevKit y el driver Chromedriver, ademas de que se configure variables de entorno para su correcto funcionamiento. Todo esto, hace que la instalación de la herramienta sea muy compleja para todos los sistemas operativos. 
 - Reportes: La tener que navegar de carpeta en carpeta para ver el reporte de cada escenario, se hace un poco dificil la lectura de los reportes, ademas las carpetas que contienen cada reporte se generan con nombres aleatorios, por lo que si se requiere un reportes de una prueba especifica, no es tan facil de encontrar
