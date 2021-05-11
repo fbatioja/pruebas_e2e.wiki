@@ -26,25 +26,26 @@ páginas creadas.
 
 ## Ventajas de utilizar Cypres:
 
-- Economia : No se necesita de grandes recursos computacionales para usarla y es muy facil de configurar 
+- Economía : No se necesita de grandes recursos computacionales para usarla y es muy fácil de configurar 
 - Lenguaje de programación: Hace uso de un lenguaje de programación con el que la mayoría de desarrolladores ha tenido algún tipo de acercamiento, que es javascript.
-- Ejecución de los escenarios: Se ejecutan de forma syncrona lo que permite tener un mayor control de los eventos
-- Faclidad de uso: Cuenta con una interfaz gráfica que aunque es muy sencilla, facilita el uso de la herramienta
-- Instalación: Es muy facil de instalar
-- Reportes: Es muy facil encontrar en donde se nos presenta una error ya que  la vista del navegador se indica la linea de nuestra prueba que presenta falla y va indicando en que parte del escenario de prueba se encuentra. Ademas se tiene un cronometro que permite ver rapidamente cuanto tiempo se tarda cada escenario
+- Ejecución de los escenarios: Se ejecutan de forma sincrona lo que permite tener un mayor control de los eventos
+- Facilidad de uso: Cuenta con una interfaz gráfica que aunque es muy sencilla, facilita el uso de la herramienta
+- Instalación: Es muy fácil de instalar
+- Reportes: Es muy fácil encontrar en donde se nos presenta un error ya que  la vista del navegador se indica la linea de nuestra prueba que presenta falla y va indicando en que parte del escenario de prueba se encuentra. Ademas se tiene un cronometro que permite ver rápidamente cuanto tiempo se tarda cada escenario
 
 ## Ventajas de utilizar Kraken:
+
 - Ejecución de los escenarios: Hay un mejor control de los estados 
-- Configuración de los escenarios de pruebas. Usa un lenguaje que se asemeja al lenguaje natural (notación Gherkin), por lo que escribir y leer escenarios es sencillo y facil de interpretar. 
-- Reportes: Ofrece en sus reportes una vista rapida de cuantos escenarios pasan y cuantos fallan
+- Configuración de los escenarios de pruebas. Usa un lenguaje que se asemeja al lenguaje natural (notación Gherkin), por lo que escribir y leer escenarios es sencillo y fácil de interpretar. 
+- Reportes: Ofrece en sus reportes una vista rápida de cuantos escenarios pasan y cuantos fallan al final de la ejecución
 
 ## Desventajas de utilizar Cypres:
-- Ejecución de los escenarios: No hay control de estados completo, en ocasiones al invocar eventos como click sobre un elemento se presenta errores porque el elemento aun no se renderiza.  Se puede mitigar colocando tiempos de espera, pero esto incrementa el tiempo de las pruebas y aun asi no se asegura que coloquemos el tiempo adecuado siempre.
 
-
+- Ejecución de los escenarios: No hay control de estados completo, en ocasiones al invocar eventos como click sobre un elemento se presenta errores porque el elemento aún no se renderiza.  Se puede mitigar colocando tiempos de espera, pero esto incrementa el tiempo de las pruebas y aun asi no se asegura que coloquemos el tiempo adecuado siempre.
 
 ## Desventajas de utilizar Kraken:
-- Economia: Requiere mejores recursos computacionales para usarla (espacio) y la configuración para empezar su uso requiere es más compleja que Cypress
+
+- Economía: Requiere mejores recursos computacionales para usarla (espacio) y la configuración para empezar su uso es más compleja que Cypress
 - Lenguaje de programación: Al hacer uso de librerías manejadas por Ruby se requiere tener conocimiento en el lenguaje y este no es tan ampliamente conocido, si se compara con Cypress que usa javascript
 - Instalación: La herramienta al ofrecer soporte para realizar pruebas tanto en móviles para Android como en aplicaciones web, requiere que se instalen  JDK, SDK, Ruby + DevKit y el driver Chromedriver, ademas de que se configure variables de entorno para su correcto funcionamiento. Todo esto, hace que la instalación de la herramienta sea muy compleja para todos los sistemas operativos. 
-- Reportes: La tener que navegar de carpeta en carpeta para ver el reporte de cada escenario, se hace un poco dificil la lectura de los reportes, ademas las carpetas que contienen cada reporte se generan con nombres aleatorios, por lo que si se requiere un reportes de una prueba especifica, no es tan facil de encontrar
+- Reportes: Al tener que navegar de carpeta en carpeta para ver el reporte de cada escenario, se hace un poco dificil la lectura de los reportes, además las carpetas que contienen cada reporte se generan con nombres aleatorios, por lo que si se requiere un reportes de una prueba especifica, no es tan facil de encontrar
